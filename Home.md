@@ -13,9 +13,9 @@ Appetizer Dart: PrimalItemAmmo_AppetizerTranqDart_C
 
 Example (make Appetizer (Blue) cost 1 Thatch and 2 Wood):  
 Place this in **Game.ini** _(**!! must be all in 1 line !!**)_  
-
+```
 ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItemConsumable_DOTAppetizer_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Thatch_C",BaseResourceRequirement=1.0,bCraftingRequireExactResourceType=false),(ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=2.0,bCraftingRequireExactResourceType=false)))  
-
+```
 
 ### Config Options  
 
