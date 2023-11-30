@@ -34,19 +34,19 @@ TranqDartPassiveDinoBuffDuration=60
 
 DOTFoodDrainMultiplier  
 - Food consumption multiplier applied when using Appetizer (blue)
-- if negative or 0 => default values is used
+- if negative or 0 => default value is used
 
 DOTFoodDrainDuration  
 - (seconds) Duration of Appetizer buff (blue)
-- if negative or 0 => default values is used
+- if negative or 0 => default value is used
 
 FlatFoodDrain  
 - How much food AppetizerX (red) removes
-- if negative or 0 => default values is used
+- if negative or 0 => default value is used
 
 TranqDartTorporMultiplier  
 - Torpor multiplier (vanilla tranq dart is 6x, shocking tranq dart is 12)
-- if negative or 0 => default values is used
+- if negative or 0 => default value is used
 
 TranqDartFoodDrain 
  - How much food each dart removes
@@ -55,6 +55,6 @@ TranqDartFoodDrain
 
 TranqDartPassiveDinoFeedingInterval  
 - How often passive dino accepts food while under the effect of the dart (seconds).
-- if negative or 0 => default values is used
+- if negative or 0 => default value is used
 
 
